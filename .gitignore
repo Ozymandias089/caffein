@@ -1,0 +1,4 @@
+# Gitignore file
+
+# Log files
+logs/**
